@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seattlesoftworks.github.io/puget-on-call/sitemap.xml

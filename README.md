@@ -1,24 +1,37 @@
-# People First IT website
+# Puget On-Call website
 
-Website for People First IT, an on-site IT break/fix and instruction small business in the greater Seattle area.
+Website for Puget On-Call, an on-call, on-site IT break/fix and instruction
+business for small and mid-size businesses in Greater Seattle and Puget Sound.
 
 Static HTML/CSS. No build step.
 
 ## Files
 
-- `index.html` - the one-page website
+- `index.html` - main one-page website
+- `iphone-screen-repair-seattle.html` - iPhone & Android screen repair page
+- `laptop-screen-repair-seattle.html` - laptop screen repair page
+- `virus-removal-seattle.html` - virus removal page
 - `styles.css` - all styles
-- `favicon.svg` - browser tab icon
+- `logo.svg` - header/footer logo mark (from the old site)
+- `favicon.svg` - browser tab icon (from the old site)
+- `robots.txt`, `sitemap.xml`, `llms.txt` - search engine helpers
 
-## Edit contact details
+## Business details on the site
 
-Open `index.html` and search for `TODO`. Replace:
+- Name: Puget On-Call
+- Phone: 206-476-9181 (`tel:+12064769181`)
+- Email: personspork@proton.me
+- Request form: sends through formsubmit.co to personspork@proton.me
+- Analytics: Google Analytics `G-58202ZL57N` (same tag as the old site)
 
-- Phone number: `(206) 555-0100` and `tel:+12065550100` (three places)
-- Email address: `hello@peoplefirstit.example` (three places)
-- Business name: `People First IT` (if you want a different name)
-- Hours in the contact section
+## Domain
+
+Suggested domain: `pugetoncall.com` (was free to register at build time).
+The free placeholder link is `https://seattlesoftworks.github.io/puget-on-call/`.
+When the real domain is bought, replace `https://seattlesoftworks.github.io/puget-on-call/`
+in the canonical/og tags, `sitemap.xml`, and `robots.txt`.
 
 ## How it is served
 
 The live copy is the `site/` folder on this server. Nginx serves it on port 80.
+The GitHub repo is `SeattleSoftworks/puget-on-call`.
