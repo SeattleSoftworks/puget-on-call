@@ -11,10 +11,19 @@ Static HTML/CSS. No build step.
 - `iphone-screen-repair-seattle.html` - iPhone & Android screen repair page
 - `laptop-screen-repair-seattle.html` - laptop screen repair page
 - `virus-removal-seattle.html` - virus removal page
-- `styles.css` - all styles
+- `styles.css` - all styles, including light and dark themes
+- `site.js` - day/night switch, saved in the browser, plus footer year
+- `fonts/` - self-hosted web fonts (Inter and Source Serif 4, open licenses)
 - `logo.svg` - header/footer logo mark (from the old site)
 - `favicon.svg` - browser tab icon (from the old site)
 - `robots.txt`, `sitemap.xml`, `llms.txt` - search engine helpers
+
+## Phone features
+
+- Sticky bottom bar on phones and tablets: Call and Request help buttons.
+- Large tap targets (46px+), 16px form fields (stops iPhone zoom), no side scroll.
+- Day/night switch in the header on every page. Follows the phone system setting at
+  first visit, then remembers the user's choice.
 
 ## Business details on the site
 
